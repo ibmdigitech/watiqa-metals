@@ -76,6 +76,14 @@ header {
     z-index: 1000;
     padding: 24px 0;
     transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    background: transparent;
+}
+
+header.scrolled {
+    background: rgba(0, 0, 0, 0.95);
+    backdrop-filter: blur(20px);
+    padding: 16px 0;
+    border-bottom: 1px solid var(--glass-border);
 }
 
 header.scrolled {

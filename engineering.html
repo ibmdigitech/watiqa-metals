@@ -20,7 +20,7 @@
     <link rel="stylesheet" href="assets/css/engineering.css">
 </head>
 <body>
-    <header>
+    <header id="header">
         <div class="container">
             <a href="index.html" class="logo">AMW<span>.</span></a>
             <nav>
@@ -38,177 +38,400 @@
         </div>
     </header>
 
-    <section class="page-hero reveal">
-        <div class="container">
-            <p class="page-label reveal reveal-up">Technical Leadership</p>
-            <h1 class="reveal reveal-up">Engineering Excellence</h1>
-            <p class="reveal reveal-up">Advancing structural integrity through computational design and robotic fabrication. Delivering precision solutions for the Middle East's most complex architectural icons.</p>
+    <!-- Hero Section -->
+    <section class="engineering-hero">
+        <div class="hero-bg">
+            <img src="assets/images/steel-factory.jpg" alt="Steel Manufacturing Facility" class="hero-image" loading="lazy">
+            <div class="hero-overlay"></div>
         </div>
-    </section>
-
-    <!-- Tech Specs -->
-    <section class="specs-section reveal reveal-up">
         <div class="container">
-            <div class="specs-grid">
-                <div class="spec-card reveal reveal-up">
-                    <svg class="spec-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M3 10h18M3 14h18M5 10v4m4-4v4m4-4v4m4-4v4"/>
-                    </svg>
-                    <h3>Max Length</h3>
-                    <p>42m</p>
-                    <span>Single Piece</span>
-                </div>
-                <div class="spec-card reveal reveal-up">
-                    <svg class="spec-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M12 2L4 7v11l8 5 8-5V7l-8-5zM12 22V12M12 12L4 7m8 5l8-5"/>
-                    </svg>
-                    <h3>Max Weight</h3>
-                    <p>250 Tons</p>
-                    <span>Per Unit</span>
-                </div>
-                <div class="spec-card reveal reveal-up">
-                    <svg class="spec-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                    </svg>
-                    <h3>Tolerance</h3>
-                    <p>±0.5mm</p>
-                    <span>Precision</span>
-                </div>
-                <div class="spec-card reveal reveal-up">
-                    <svg class="spec-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m-1 4h1m5-12h1m-1 4h1m-1 4h1"/>
-                    </svg>
-                    <h3>Annual Output</h3>
-                    <p>62,000</p>
-                    <span>Tons/Year</span>
+            <div class="hero-content">
+                <p class="hero-label">Advanced Manufacturing</p>
+                <h1>Engineering<br>Excellence</h1>
+                <p>State-of-the-art facilities with cutting-edge technology. 62,000 tons annual capacity delivering precision steel solutions across the Middle East.</p>
+                <div class="hero-stats">
+                    <div class="h-stat">
+                        <span class="h-stat-num">62,000+</span>
+                        <span class="h-stat-label">Tons/Year</span>
+                    </div>
+                    <div class="h-stat">
+                        <span class="h-stat-num">250</span>
+                        <span class="h-stat-label">Ton Max Lift</span>
+                    </div>
+                    <div class="h-stat">
+                        <span class="h-stat-num">±0.5mm</span>
+                        <span class="h-stat-label">Precision</span>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Equipment -->
-    <section class="equipment-section reveal reveal-up">
+    <!-- Capabilities Banner -->
+    <section class="capabilities-banner">
         <div class="container">
-            <div class="section-header reveal reveal-up">
-                <p class="label">Facilities</p>
-                <h2>Industrial Capabilities</h2>
+            <div class="cap-items">
+                <div class="cap-item">
+                    <span class="cap-num">12</span>
+                    <span class="cap-text">CNC Lines</span>
+                </div>
+                <div class="cap-item">
+                    <span class="cap-num">8</span>
+                    <span class="cap-text">Laser Cutters</span>
+                </div>
+                <div class="cap-item">
+                    <span class="cap-num">22</span>
+                    <span class="cap-text">Welding Cells</span>
+                </div>
+                <div class="cap-item">
+                    <span class="cap-num">4</span>
+                    <span class="cap-text">ISO Certifications</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Equipment Section -->
+    <section class="equipment-section">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <p class="label">Facilities</p>
+                    <h2>Industrial Capabilities</h2>
+                </div>
             </div>
             <div class="equipment-grid">
-                <div class="equipment-card reveal reveal-up">
+                <div class="equipment-card">
+                    <div class="eq-header">
+                        <div class="eq-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.384-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
+                            </svg>
+                        </div>
+                        <span class="eq-number">01</span>
+                    </div>
                     <h3>5-Axis CNC Gantry Mills</h3>
-                    <p>Large-scale precision milling for complex structural components. 18m x 5m x 2m work envelope.</p>
+                    <p>Large-scale precision milling for complex structural components with 18m x 5m x 2m work envelope. AdvancedCAD/CAM integration.</p>
                     <div class="equipment-specs">
-                        <span class="eq-spec">Qty: 12</span>
-                        <span class="eq-spec">Brand: Peddinghaus</span>
+                        <span class="eq-spec">12 Units</span>
+                        <span class="eq-spec">Peddinghaus</span>
+                        <span class="eq-spec">18m x 5m</span>
                     </div>
                 </div>
-                <div class="equipment-card reveal reveal-up">
+                <div class="equipment-card">
+                    <div class="eq-header">
+                        <div class="eq-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                            </svg>
+                        </div>
+                        <span class="eq-number">02</span>
+                    </div>
                     <h3>Laser Cutting Systems</h3>
-                    <p>High-power fiber lasers for precision plate cutting up to 25mm thickness.</p>
+                    <p>High-power 12kW fiber lasers for precision plate cutting up to 25mm thickness. Nitrogen-assisted cutting for clean edges.</p>
                     <div class="equipment-specs">
-                        <span class="eq-spec">Qty: 8</span>
-                        <span class="eq-spec">Power: 12kW</span>
+                        <span class="eq-spec">8 Units</span>
+                        <span class="eq-spec">12kW</span>
+                        <span class="eq-spec">25mm Cap</span>
                     </div>
                 </div>
-                <div class="equipment-card reveal reveal-up">
-                    <h3>Automatic Welding</h3>
-                    <p>Robotic welding cells for consistent, high-quality fabrication.</p>
+                <div class="equipment-card">
+                    <div class="eq-header">
+                        <div class="eq-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                            </svg>
+                        </div>
+                        <span class="eq-number">03</span>
+                    </div>
+                    <h3>Robotic Welding Cells</h3>
+                    <p>22 automated welding cells with FCAW & GMAW capabilities. Real-time weld monitoring and digital quality tracking.</p>
                     <div class="equipment-specs">
-                        <span class="eq-spec">Qty: 22</span>
-                        <span class="eq-spec">Type: FCAW</span>
+                        <span class="eq-spec">22 Cells</span>
+                        <span class="eq-spec">FCAW/GMAW</span>
+                        <span class="eq-spec">24/7</span>
                     </div>
                 </div>
-                <div class="equipment-card reveal reveal-up">
-                    <h3>Plate Roll Machines</h3>
-                    <p>4-roll plate bending for cylindrical and conical tank fabrication.</p>
-                    <div class="equipment-specs">
-                        <span class="eq-spec">Qty: 6</span>
-                        <span class="eq-spec">Cap: 50mm</span>
+                <div class="equipment-card">
+                    <div class="eq-header">
+                        <div class="eq-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                            </svg>
+                        </div>
+                        <span class="eq-number">04</span>
                     </div>
-                </div>
-                <div class="equipment-card reveal reveal-up">
                     <h3>CNC Press Brakes</h3>
-                    <p>Precision bending to ±0.5mm tolerance across all profiles.</p>
+                    <p>12 precision press brakes with 300T force capacity. Multi-axis back gauges for complex bending operations.</p>
                     <div class="equipment-specs">
-                        <span class="eq-spec">Qty: 12</span>
-                        <span class="eq-spec">Force: 300T</span>
+                        <span class="eq-spec">12 Units</span>
+                        <span class="eq-spec">300T</span>
+                        <span class="eq-spec">±0.5mm</span>
                     </div>
                 </div>
-                <div class="equipment-card reveal reveal-up">
-                    <h3>Blast Cleaning</h3>
-                    <p>Automated shot blast systems for surface preparation to SA2.5.</p>
-                    <div class="equipment-specs">
-                        <span class="eq-spec">Qty: 2</span>
-                        <span class="eq-spec">Size: 6m x 4m</span>
+                <div class="equipment-card">
+                    <div class="eq-header">
+                        <div class="eq-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                            </svg>
+                        </div>
+                        <span class="eq-number">05</span>
                     </div>
+                    <h3>Shot Blast Systems</h3>
+                    <p>Automated SA2.5 surface preparation. Two blast chambers with 6m x 4m capacity for large-scale fabrication.</p>
+                    <div class="equipment-specs">
+                        <span class="eq-spec">2 Units</span>
+                        <span class="eq-spec">SA2.5</span>
+                        <span class="eq-spec">6m x 4m</span>
+                    </div>
+                </div>
+                <div class="equipment-card">
+                    <div class="eq-header">
+                        <div class="eq-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.384-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
+                            </svg>
+                        </div>
+                        <span class="eq-number">06</span>
+                    </div>
+                    <h3>Plate Roll Machines</h3>
+                    <p>6 advanced 4-roll machines for cylindrical and conical tank fabrication. Up to 50mm plate capacity.</p>
+                    <div class="equipment-specs">
+                        <span class="eq-spec">6 Units</span>
+                        <span class="eq-spec">50mm</span>
+                        <span class="eq-spec">4-Roll</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Specs Grid -->
+    <section class="tech-specs-section">
+        <div class="container">
+            <div class="tech-grid">
+                <div class="tech-card large">
+                    <div class="tech-icon">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"/>
+                        </svg>
+                    </div>
+                    <h3>Maximum Single Piece</h3>
+                    <p class="tech-value">42m</p>
+                    <span class="tech-label">Length</span>
+                    <div class="tech-detail">Up to 250 tons per unit weight capacity</div>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                        </svg>
+                    </div>
+                    <h3>Precision Tolerance</h3>
+                    <p class="tech-value">±0.5mm</p>
+                    <span class="tech-label">Industry Leading</span>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                    </div>
+                    <h3>Annual Output</h3>
+                    <p class="tech-value">62,000</p>
+                    <span class="tech-label">Tons/Year</span>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3>Production Capacity</h3>
+                    <p class="tech-value">500+</p>
+                    <span class="tech-label">Projects/Year</span>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Certifications -->
-    <section class="certs-section reveal reveal-up">
+    <section class="certs-section">
         <div class="container">
-            <div class="section-header reveal reveal-up">
-                <p class="label">Compliance</p>
-                <h2>Global Certifications</h2>
+            <div class="section-header">
+                <div>
+                    <p class="label">Compliance</p>
+                    <h2>Global Certifications</h2>
+                </div>
             </div>
             <div class="certs-grid">
-                <div class="cert-card reveal reveal-up">
-                    <h3>ISO 9001:2015</h3>
-                    <p>Quality Management</p>
+                <div class="cert-card">
+                    <div class="cert-badge">ISO</div>
+                    <h3>9001:2015</h3>
+                    <p>Quality Management System - Ensuring consistent quality in all steel fabrication processes.</p>
+                    <div class="cert-details">
+                        <span>Validated 2024</span>
+                        <span>DNV GL</span>
+                    </div>
                 </div>
-                <div class="cert-card reveal reveal-up">
-                    <h3>ISO 14001:2015</h3>
-                    <p>Environmental Management</p>
+                <div class="cert-card">
+                    <div class="cert-badge">ISO</div>
+                    <h3>14001:2015</h3>
+                    <p>Environmental Management - Minimizing environmental impact across all operations.</p>
+                    <div class="cert-details">
+                        <span>Validated 2024</span>
+                        <span>DNV GL</span>
+                    </div>
                 </div>
-                <div class="cert-card reveal reveal-up">
-                    <h3>ISO 45001:2018</h3>
-                    <p>Occupational Health & Safety</p>
+                <div class="cert-card">
+                    <div class="cert-badge">ISO</div>
+                    <h3>45001:2018</h3>
+                    <p>Occupational Health & Safety - Zero accident target with comprehensive safety protocols.</p>
+                    <div class="cert-details">
+                        <span>Validated 2024</span>
+                        <span>DNV GL</span>
+                    </div>
                 </div>
-                <div class="cert-card reveal reveal-up">
-                    <h3>EN 1090-2</h3>
-                    <p>CE Marking - Execution Class 4</p>
+                <div class="cert-card">
+                    <div class="cert-badge">EN</div>
+                    <h3>1090-2</h3>
+                    <p>CE Marking Execution Class 4 - Highest classification for structural steel fabrication.</p>
+                    <div class="cert-details">
+                        <span>Validated 2024</span>
+                        <span>Notified Body</span>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- R&D -->
-    <section class="rd-section reveal reveal-up">
+    <!-- R&D Section -->
+    <section class="rd-section">
         <div class="container">
-            <div class="section-header reveal reveal-up">
-                <p class="label">Innovation</p>
-                <h2>Research & Development</h2>
+            <div class="section-header">
+                <div>
+                    <p class="label">Innovation</p>
+                    <h2>Research & Development</h2>
+                </div>
             </div>
             <div class="rd-grid">
-                <div class="rd-card reveal reveal-left">
-                    <h3>Materials Testing Lab</h3>
-                    <p>In-house metallurgical testing including chemical analysis, mechanical testing, and weld procedure qualification.</p>
-                    <div class="rd-stats">
-                        <div class="rd-stat">
-                            <span>24/7</span>
-                            <label>Testing</label>
+                <div class="rd-card">
+                    <div class="rd-header">
+                        <div class="rd-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.384-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
+                            </svg>
                         </div>
-                        <div class="rd-stat">
-                            <span>5</span>
-                            <label>Engineers</label>
+                        <span class="rd-label">Materials Lab</span>
+                    </div>
+                    <h3>Materials Testing Laboratory</h3>
+                    <p>In-house metallurgical testing facility with chemical analysis, mechanical testing, hardness testing, and weld procedure qualification (WPS/PQR). Full destructive and non-destructive testing capabilities.</p>
+                    <div class="rd-features">
+                        <div class="rd-feature">
+                            <span class="rf-num">24/7</span>
+                            <span class="rf-text">Testing</span>
                         </div>
+                        <div class="rd-feature">
+                            <span class="rf-num">5+</span>
+                            <span class="rf-text">Engineers</span>
+                        </div>
+                        <div class="rd-feature">
+                            <span class="rf-num">100%</span>
+                            <span class="rf-text">Compliance</span>
+                        </div>
+                    </div>
+                    <div class="rd-list">
+                        <h4>Testing Capabilities:</h4>
+                        <ul>
+                            <li>Chemical Analysis (OES)</li>
+                            <li>Tensile & Impact Testing</li>
+                            <li>Hardness (HB, HV, HRC)</li>
+                            <li>Ultrasonic Testing (UT)</li>
+                            <li>Dye Penetrant Testing (PT)</li>
+                            <li>Magnetic Particle Testing (MT)</li>
+                        </ul>
                     </div>
                 </div>
-                <div class="rd-card reveal reveal-right">
-                    <h3>BIM & Digital Engineering</h3>
-                    <p>Full 3D modeling capabilities with clash detection and fabrication data extraction.</p>
-                    <div class="rd-stats">
-                        <div class="rd-stat">
-                            <span>BIM</span>
-                            <label>Level 2</label>
+                <div class="rd-card">
+                    <div class="rd-header">
+                        <div class="rd-icon">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/>
+                            </svg>
                         </div>
-                        <div class="rd-stat">
-                            <span>NC1</span>
-                            <label>CNC Output</label>
+                        <span class="rd-label">Digital Engineering</span>
+                    </div>
+                    <h3>BIM & Digital Engineering</h3>
+                    <p>Full 3D modeling capabilities with advanced BIM Level 2 implementation. Real-time clash detection, fabrication data extraction, and CNC program generation for seamless production.</p>
+                    <div class="rd-features">
+                        <div class="rd-feature">
+                            <span class="rf-num">BIM</span>
+                            <span class="rf-text">Level 2</span>
+                        </div>
+                        <div class="rd-feature">
+                            <span class="rf-num">NC1</span>
+                            <span class="rf-text">CNC Output</span>
+                        </div>
+                        <div class="rd-feature">
+                            <span class="rf-num">100%</span>
+                            <span class="rf-text">3D Models</span>
                         </div>
                     </div>
+                    <div class="rd-list">
+                        <h4>Software Stack:</h4>
+                        <ul>
+                            <li>Tekla Structures</li>
+                            <li>AutoCAD Plant 3D</li>
+                            <li>SolidWorks</li>
+                            <li>Revit</li>
+                            <li>NestFab</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Flow -->
+    <section class="process-section">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <p class="label">Workflow</p>
+                    <h2>Fabrication Process</h2>
+                </div>
+            </div>
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="ps-number">01</div>
+                    <h3>Engineering</h3>
+                    <p>3D modeling, structural analysis, and fabrication drawings</p>
+                </div>
+                <div class="process-step">
+                    <div class="ps-number">02</div>
+                    <h3>Cutting</h3>
+                    <p>CNC laser, plasma, and oxy-fuel cutting to specification</p>
+                </div>
+                <div class="process-step">
+                    <div class="ps-number">03</div>
+                    <h3>Assembly</h3>
+                    <p>Fit-up, tack welding, and pre-assembly verification</p>
+                </div>
+                <div class="process-step">
+                    <div class="ps-number">04</div>
+                    <h3>Welding</h3>
+                    <p>Automated robotic and semi-automatic welding processes</p>
+                </div>
+                <div class="process-step">
+                    <div class="ps-number">05</div>
+                    <h3>Finishing</h3>
+                    <p>Grinding, shot blast, and anti-corrosion treatment</p>
+                </div>
+                <div class="process-step">
+                    <div class="ps-number">06</div>
+                    <h3>Delivery</h3>
+                    <p>Quality inspection, marking, and logistics to site</p>
                 </div>
             </div>
         </div>
@@ -278,8 +501,17 @@
 
     <script src="assets/js/main.js"></script>
     <script>
+        const header = document.getElementById('header');
         const mobileBtn = document.querySelector('.mobile-menu-btn');
         const nav = document.querySelector('nav');
+        
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
         
         mobileBtn.addEventListener('click', () => {
             nav.classList.toggle('active');
