@@ -1,0 +1,234 @@
+.page-hero {
+    padding: 200px 0 100px;
+    background: linear-gradient(135deg, #050505 0%, #0a0a1a 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.page-hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 70% 30%, rgba(255, 69, 0, 0.08) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+.page-hero::after {
+    content: '';
+    position: absolute;
+    bottom: -50px;
+    right: -50px;
+    width: 300px;
+    height: 300px;
+    border: 1px solid rgba(255, 69, 0, 0.1);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.filter-bar {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 60px;
+    flex-wrap: wrap;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.filter-btn {
+    background: transparent;
+    border: 1px solid transparent;
+    padding: 8px 16px;
+    font-size: 11px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+}
+
+.filter-btn::after {
+    content: '';
+    position: absolute;
+    bottom: -21px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--accent);
+    transition: width 0.4s ease;
+}
+
+.filter-btn:hover {
+    color: var(--secondary);
+}
+
+.filter-btn.active {
+    color: var(--accent);
+}
+
+.filter-btn.active::after {
+    width: 100%;
+}
+
+.projects-section {
+    padding: 80px 0 120px;
+    background: #050505;
+    position: relative;
+}
+
+.projects-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: 
+        linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+    background-size: 60px 60px;
+    pointer-events: none;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 30px;
+}
+
+.project-card {
+    grid-column: span 4;
+    position: relative;
+    overflow: hidden;
+    background: #111;
+    aspect-ratio: 4/5;
+    transition: all 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.project-card.tall {
+    grid-column: span 6;
+    grid-row: span 2;
+    aspect-ratio: auto;
+}
+
+.project-card.medium {
+    grid-column: span 6;
+}
+
+.project-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.8) grayscale(0.2);
+    transition: transform 0.8s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.project-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.9) 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 40px;
+    transform: translateY(20px);
+    opacity: 0;
+    transition: all 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+}
+
+.project-card:hover .project-image {
+    transform: scale(1.1);
+    filter: brightness(0.5) blur(2px);
+}
+
+.project-card:hover .project-overlay {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.project-category {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: var(--accent);
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.project-category::before {
+    content: '';
+    width: 20px;
+    height: 1px;
+    background: var(--accent);
+}
+
+.project-name {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: var(--secondary);
+    line-height: 1.2;
+}
+
+.project-specs {
+    display: grid;
+    grid-auto-flow: column;
+    gap: 30px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.spec-item label {
+    font-size: 9px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: rgba(255,255,255,0.5);
+    display: block;
+    margin-bottom: 6px;
+}
+
+.spec-item span {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--secondary);
+}
+
+/* Blueprint overlay on hover */
+.project-card::after {
+    content: '';
+    position: absolute;
+    inset: 40px;
+    border: 1px solid rgba(255, 69, 0, 0.2);
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.6s ease;
+}
+
+.project-card:hover::after {
+    opacity: 1;
+}
+
+@media (max-width: 1200px) {
+    .project-card, .project-card.tall, .project-card.medium {
+        grid-column: span 6;
+    }
+}
+
+@media (max-width: 768px) {
+    .project-card, .project-card.tall, .project-card.medium {
+        grid-column: span 12;
+    }
+    
+    .projects-grid {
+        gap: 20px;
+    }
+    
+    .project-card {
+        aspect-ratio: 1;
+    }
+}
